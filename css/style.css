@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+li,
+a,
+p {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+    height: 500px;
+    background: url("../img/1.png") center/cover;
+    color: #ffffff;
+    padding: 50px;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.about h2 {
+    display: flex;
+    justify-content: center;
+    padding: 50px
+}
+
+.box-col h1 {
+    font-size: 30px;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+.box-col img {
+    width: 100%;
+    margin-bottom: 25px;
+}
+.about h3 {
+    display: flex;
+    justify-content: center;
+    padding: 50px
+}
